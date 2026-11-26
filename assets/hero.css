@@ -1,0 +1,69 @@
+/* Octopus Brand Book: palette 24.11.2026; typography unchanged. */
+:root {
+  --geo-blue:#00356A;
+  --geo-intelligent-blue:#0672BF;
+  --geo-digital-sky:#46B6EF;
+  --geo-midnight-navy:#002348;
+  --geo-gold:#F7C667;
+  --geo-orange:#FE7D01;
+  --geo-soft-ice:#EAF5FC;
+  --geo-gradient:linear-gradient(90deg,#002348 0%,#00356A 40%,#0672BF 75%,#46B6EF 100%);
+  --serif:Georgia,"Times New Roman",serif;
+  --sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+}
+*,*::before,*::after {box-sizing:border-box}
+body {margin:0;background:var(--geo-midnight-navy);font-family:var(--sans);color:var(--geo-soft-ice)}
+.hero {background:radial-gradient(ellipse at 92% 12%,var(--geo-intelligent-blue),transparent 62%),linear-gradient(110deg,var(--geo-midnight-navy) 0%,var(--geo-blue) 73%,var(--geo-intelligent-blue) 100%);border-bottom:3px solid var(--geo-gold)}
+.hero-inner {max-width:1920px;margin:auto;display:grid;grid-template-areas:"copy" "art" "actions";grid-template-columns:minmax(0,1fr);padding:1.5rem 1rem 2rem;gap:1.15rem;align-items:center}
+.hero-copy {grid-area:copy;min-width:0}
+.eyebrow {font-weight:650;font-size:clamp(.75rem,2.8vw,1rem);letter-spacing:.045em;line-height:1.4;margin:0;overflow-wrap:anywhere}
+.gold-line {display:block;width:43%;height:.55rem;margin:.9rem 0 0;background:var(--geo-gold);clip-path:polygon(0 100%,29% 20%,54% 0,75% 20%,100% 80%,74% 45%,53% 40%,29% 55%)}
+.gold-line--short {width:31%;height:.4rem;margin:.55rem 0 1rem}
+h1 {font-family:var(--serif);font-weight:700;font-size:clamp(1.85rem,7.1vw,3.4rem);line-height:1.08;margin:0 0 .95rem;overflow-wrap:anywhere}
+h1 span {display:block;color:var(--geo-gold)}
+.trigger {font-size:clamp(1rem,4.5vw,1.7rem);line-height:1.25;max-width:35ch;margin:0 0 .85rem}
+.benefit {color:var(--geo-gold);font-size:clamp(1.35rem,5.4vw,2.65rem);font-weight:750;line-height:1.12;max-width:25ch;margin:0;overflow-wrap:anywhere}
+.hero-art {grid-area:art;margin:0;min-width:0;width:100%;justify-self:end;align-self:center}
+.hero-art img {display:block;width:100%;height:auto;object-fit:contain}
+.hero-actions {grid-area:actions;display:grid;grid-template-columns:minmax(0,1fr);gap:.75rem;min-width:0}
+.cta {min-height:3.5rem;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.8rem 1rem;border:2px solid transparent;border-radius:1.35rem;font-family:var(--sans);font-size:1rem;line-height:1.35;font-weight:650;text-align:left;text-decoration:none;overflow-wrap:anywhere}
+.cta svg {flex:none}
+.cta--primary {background:var(--geo-orange);color:var(--geo-midnight-navy)}
+.cta--secondary {background:transparent;color:var(--geo-soft-ice);border-color:var(--geo-gold);opacity:1}
+.cta--primary:hover {box-shadow:0 0 0 2px var(--geo-soft-ice)}
+.cta:focus-visible {outline:3px solid var(--geo-soft-ice);outline-offset:4px}
+.cta:disabled {cursor:default}
+.benefit-strip {list-style:none;margin:0;padding:1.05rem .25rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;background:var(--geo-soft-ice);color:var(--geo-midnight-navy);border-bottom:3px solid var(--geo-gold)}
+.benefit-strip li {min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:.45rem;padding:.15rem .35rem;font-weight:700;font-size:clamp(.7rem,2.85vw,1.1rem);line-height:1.16;overflow-wrap:anywhere}
+.benefit-strip li+li {border-inline-start:1px solid var(--geo-gold)}
+.benefit-strip svg {width:clamp(2.25rem,9.5vw,4.6rem);height:auto;flex:none;color:color-mix(in srgb,var(--geo-gold) 58%,var(--geo-midnight-navy))}
+/* RD-06 tablet: separately scaled graphic; stacked actions if needed. */
+@media (min-width:768px) {
+ .hero-inner {grid-template-areas:"copy art" "actions actions";grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);padding:2rem 1.65rem;gap:1.4rem}
+ .eyebrow {font-size:.85rem}
+ h1 {font-size:clamp(1.95rem,3.65vw,2.7rem)}
+ .trigger {font-size:clamp(1rem,2.1vw,1.35rem)}
+ .benefit {font-size:clamp(1.5rem,3vw,2rem)}
+ .hero-actions {grid-template-columns:repeat(2,minmax(0,1fr));max-width:47rem}
+ .benefit-strip {padding:1.45rem 1.2rem}
+ .benefit-strip li {font-size:1.1rem;padding:.3rem 1rem}
+ .benefit-strip svg {width:3.4rem}
+}
+/* RD-06 desktop: preserve the supplied horizontal composition. */
+@media (min-width:1024px) {
+ .hero-inner {grid-template-areas:"copy art" "actions art";grid-template-columns:minmax(0,47fr) minmax(0,53fr);grid-template-rows:auto auto;column-gap:0;row-gap:clamp(1rem,1.45vw,1.6rem);padding:clamp(2rem,3.1vw,3.7rem) 0 clamp(2.3rem,4.1vw,4.7rem) clamp(2rem,4.65vw,5.5rem);min-height:40.4vw;align-content:center}
+ .hero-copy {padding-right:.7rem;align-self:end}
+ .eyebrow {font-size:clamp(.88rem,1.38vw,1.55rem)}
+ .gold-line--short {margin:.6rem 0 clamp(1rem,1.7vw,2rem)}
+ h1 {font-size:clamp(2.05rem,3.5vw,4.2rem);margin-bottom:clamp(.85rem,1.2vw,1.5rem)}
+ .trigger {font-size:clamp(1.15rem,1.8vw,2rem);margin-bottom:clamp(.7rem,1.2vw,1.4rem)}
+ .benefit {font-size:clamp(1.65rem,2.75vw,3.3rem)}
+ .benefit span {display:block}
+ .gold-line {margin-top:1rem}
+ .hero-actions {grid-template-columns:minmax(0,1fr) minmax(0,1.06fr);gap:.75rem;padding-right:.7rem;align-self:start;max-width:none}
+ .cta {font-size:clamp(.78rem,1.08vw,1.2rem);min-height:clamp(3.65rem,4.6vw,5.3rem);padding:.65rem clamp(.65rem,.95vw,1.3rem)}
+ .cta--secondary {font-weight:550}
+ .benefit-strip {padding:clamp(1.3rem,2vw,2.4rem) clamp(1rem,4vw,5rem)}
+ .benefit-strip li {flex-direction:row;gap:clamp(.8rem,1.8vw,2rem);text-align:left;font-size:clamp(1.12rem,1.7vw,2rem);padding:.35rem 1rem}
+ .benefit-strip svg {width:clamp(3.2rem,5vw,5.5rem)}
+}
