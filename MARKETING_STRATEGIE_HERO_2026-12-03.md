@@ -1,4 +1,4 @@
-# Octopus — маркетинговая стратегия и согласованные тексты HERO
+# Octopus — маркетинговая стратегия и согласованные тексты HOME-01 и HOME-02
 
 **Дата:** 03.12.2026  
 **Статус:** согласовано, но не внедрено.
@@ -40,7 +40,7 @@ Octopus не позиционируется исключительно как GE
 
 | Элемент | Текст |
 |---|---|
-| Верхняя строка / слоган | OCTOPUS macht Marketing kinderleicht. |
+| Верхняя строка / H1 | OCTOPUS – Neue Kunden gewinnen mit GEO und automatisiertem digitalem Marketing |
 | Первое предложение — идентификация | Konzentriere dich auf das, worin du Experte bist. |
 | Второе предложение — боль / триггер | Nicht auf den täglichen Kampf um die Gewinnung neuer Kunden. |
 | Третье предложение — решение | Baue eine digitale Präsenz auf, die dir heute und in Zukunft hilft, neue Kunden zu gewinnen – auch durch Empfehlungen von ChatGPT und anderen KI-Systemen. |
@@ -49,15 +49,69 @@ Octopus не позиционируется исключительно как GE
 
 ## 3. Логика коммуникации
 
-Последовательность: слоган → идентификация предпринимателя → его боль → решение → первый шаг.
+Последовательность HOME-01: H1 с основным позиционированием → идентификация предпринимателя → его боль → решение → первый шаг. Слоган «Octopus macht Marketing kinderleicht.» переносится в HOME-02 в качестве H3.
 
 Первые два предложения сохраняются. Третье предложение отвечает на обозначенную проблему: как привлекать новых клиентов сегодня и в будущем, не ограничивая решение рекомендациями ChatGPT. Оно раскрывает цифровую представленность бизнеса как основу привлечения клиентов и вызывает интерес к дальнейшему знакомству с Octopus.
 
 Основная кнопка «Mach den ersten Schritt» приглашает сделать первый шаг. GEO Pass является инструментом этого первого шага к построению целостной цифровой представленности, а не самостоятельной конечной целью клиента. После нажатия необходимо объяснить связь GEO Pass с этой задачей. Конкретная реализация не утверждается данным документом.
 
-## 4. Границы согласованных изменений
+## 4. HOME-02 — согласованный текст немецкой версии
 
-Документ фиксирует стратегию и согласованные тексты верхней части HERO для последующей работы. Нижнюю часть HERO, иконки, дизайн и визуальное оформление пока не пересматриваем. Вопрос о повторении слогана в нижней строке остаётся открытым. Другие языковые версии не изменяются.
+**H2 — единый заголовок, визуально две строки:**
+
+Wie gewinnst du heute und in Zukunft neue Kunden?
+
+Und wie hilft dir Octopus dabei?
+
+**H3:** Das Such- und Kaufverhalten deiner potenziellen Kunden verändert sich.
+
+Früher suchten sie bei Google oder auf Instagram. Heute fragen sie zunehmend ChatGPT und andere KI-Systeme nach konkreten Empfehlungen.
+
+In Zukunft werden sie immer häufiger ganze Aufgaben an ihre persönlichen KI-Agenten delegieren – vom wöchentlichen Einkauf bis zur Planung einer Familienreise.
+
+**H3:** Doch was kannst du tun, damit auch dein Unternehmen von diesen KI-Systemen empfohlen wird?
+
+Genau hier setzt **GEO (Generative Engine Optimization)** an.
+
+Denn die Grundlage für KI-Empfehlungen ist nicht allein deine Website, sondern deine gesamte für die KI zugängliche digitale Präsenz.
+
+**H3:** Octopus macht Marketing kinderleicht.
+
+Octopus strukturiert, optimiert, ergänzt und vernetzt deine digitalen Informationen weitgehend automatisch, damit dein Unternehmen heute und in Zukunft besser gefunden und empfohlen werden kann.
+
+**Du brauchst weder Marketingkenntnisse noch technisches Know-how. Octopus übernimmt das für dich.**
+
+Логика HOME-02: изменение поискового и покупательского поведения → переход от самостоятельного поиска к рекомендациям ИИ и в перспективе делегированию задач личным ИИ-агентам → потребность в GEO → взаимосвязь GEO с целостной цифровой представленностью → практически автоматизированная работа Octopus без необходимости специальных знаний клиента. Привлечение клиентов важно сегодня, а не только в будущем.
+
+## 5. Техническая структура HOME-01 и HOME-02
+
+Единая семантическая иерархия главной страницы. Визуальные размеры текста определяются отдельно от HTML-тегов.
+
+| Блок | Элемент | HTML |
+|---|---|---|
+| HOME-01 | Верхняя строка: OCTOPUS – Neue Kunden gewinnen mit GEO und automatisiertem digitalem Marketing | H1 |
+| HOME-01 | Первое, второе и третье рекламные предложения | p; сохранить согласованные визуальные выделения |
+| HOME-02 | Wie gewinnst du heute und in Zukunft neue Kunden? Und wie hilft dir Octopus dabei? | Один H2, визуально две строки |
+| HOME-02 | Das Such- und Kaufverhalten deiner potenziellen Kunden verändert sich. | H3 |
+| HOME-02 | Doch was kannst du tun, damit auch dein Unternehmen von diesen KI-Systemen empfohlen wird? | H3 |
+| HOME-02 | Octopus macht Marketing kinderleicht. | H3 |
+| HOME-02 | Основные абзацы | p |
+| HOME-02 | GEO (Generative Engine Optimization) и заключительные два предложения о знаниях и помощи Octopus | strong внутри p |
+
+В HERO не используются H2 и H3. В HOME-02 два начальных вопроса объединяются технически в один H2, а не два отдельных заголовка; три тематических подзаголовка имеют одинаковый уровень H3.
+
+### Обоснование H1 и приоритетные поисковые намерения
+
+H1 объединяет две согласованные категории потенциальных клиентов с разными уровнями осведомлённости по лестнице Ханта:
+
+- Предприниматель, которому нужны клиенты уже сейчас и который ищет способы их привлечения, не обязательно зная о GEO. Примеры: Wie gewinne ich neue Kunden? Wo finde ich neue Kunden? Wie bekomme ich mehr Kunden? Wie kann ich online Kunden gewinnen?
+- Предприниматель, уже слышавший о GEO и ищущий быстрое, простое решение или исполнителя. Примеры: Wie werde ich von ChatGPT empfohlen? Wer bietet GEO-Optimierung an? Wer kann GEO für mein Unternehmen umsetzen? Wie kann ich mein Unternehmen für KI-Empfehlungen optimieren?
+
+Это примеры поисковых намерений, не проверенные данные о частотности. В H1 сначала обозначена потребность клиента (Neue Kunden gewinnen), затем стратегический инструмент (GEO), затем более широкие возможности и отличие Octopus (automatisiertes digitales Marketing). H1 не является гарантией рекомендаций ИИ.
+
+## 6. Границы согласованных изменений
+
+Документ фиксирует стратегию, согласованные тексты верхней части HERO и HOME-02, а также техническую иерархию обоих блоков для последующей работы. Нижнюю часть HERO, иконки, дизайн и визуальное оформление пока не пересматриваем. Вопрос о повторении слогана в нижней строке остаётся открытым. Другие языковые версии не изменяются.
 
 Создание документа не является разрешением на изменение существующих файлов, кода, регламентов, настроек или действующей страницы. Внедрение требует отдельного согласования.
 
